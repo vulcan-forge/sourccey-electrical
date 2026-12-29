@@ -1,5 +1,7 @@
 # Sourccey Electrical
 
+> **Sourccey has launched as an open-source robot!** Meet Sourccey at [vulcanrobotics.ai](https://vulcanrobotics.ai/).
+
 Open-source hardware design files for the Sourccey electrical system.
 
 This repository is intended to contain the complete KiCad design source,
